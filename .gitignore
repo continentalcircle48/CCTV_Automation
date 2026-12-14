@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Python build & caches
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs & generated CSV outputs (keep folder via .gitkeep)
+*.log
+logs/*
+!logs/.gitkeep
+
+# Video datasets & processed outputs (keep folders via .gitkeep)
+data/raw_videos/*
+!data/raw_videos/.gitkeep
+data/processed_videos/*
+!data/processed_videos/.gitkeep
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+
+# Temporary files
+tmp/
+temp/
+
+# Large ML/model weights & Ultralytics runs
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.pt
+*.pth
+*.onnx
+models/weights/*
+!models/weights/.gitkeep
+runs/
+
+# Secrets
+secrets/
+credentials/

@@ -1,0 +1,6 @@
+ultralytics>=8.3.0      # YOLO models and built-in ByteTrack/BoT-SORT tracking (8.3+ fixes several tracker edge cases)
+opencv-python>=4.9.0    # Video processing and frame drawing
+pandas>=2.2.0           # Data logging, CSV export, per-ID summaries
+numpy>=1.26.0           # Signal mathematics (EMA, centroid distance, frame-diff energy)
+scipy>=1.13.0           # Signal processing utilities (used by classifier internals)
+jupyter>=1.0.0          # For data_analysis.ipynb in VS Code
